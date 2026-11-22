@@ -90,7 +90,6 @@ Email: akamatsu [at] eagle.sophia.ac.jp
 ---
 
 Research site: https://yuji-akamatsu.github.io/research/<br>
-Note: https://note.com/proactive_ai<br>
 
 ## ENGLISH
 
