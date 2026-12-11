@@ -48,7 +48,7 @@ Proactive Intelligence をテーマとして、観測データから将来状態
 　*How Well Do Gradients Explain Forecast Responses? Perturbation-Dependent Faithfulness in Time-Series Forecasting* <br>
 　February 22, 2027 · Montréal, Canada
 
-* **NeurIPS 2026 Workshop on Trustworthy AI Evaluation (TAE) — Full Paper Accepted** <br> https://tai-eval.github.io/papers/ <br>
+* **NeurIPS 2026 Workshop on Trustworthy AI Evaluation (TAE) — Full Paper Accepted**
   *When Attention Does Not Explain the Peak: Temporal Reference vs. Forecast Output in Attention-Based Time-Series Forecasting* <br>
   https://neurips.cc/virtual/2026/loc/sydney/178217<br>
   December 11, 2026 · Sydney, Australia 
