@@ -47,7 +47,7 @@ Proactive Intelligence をテーマとして、観測データから将来状態
 
 * **AAAI 2027 Workshop on AI for Time Series Analysis (AI4TS) — Full Paper Accepted** <br>
 　*How Well Do Gradients Explain Forecast Responses? Perturbation-Dependent Faithfulness in Time-Series Forecasting* <br>
-　February 22, 2027 · Montréal, Canada
+　February 23, 2027 · Montréal, Canada
 
 * **NeurIPS 2026 Workshop on Trustworthy AI Evaluation (TAE) — Full Paper Accepted** <br>
 　*When Attention Does Not Explain the Peak: Temporal Reference vs. Forecast Output in Attention-Based Time-Series Forecasting* <br>
