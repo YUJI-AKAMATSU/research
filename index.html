@@ -249,11 +249,11 @@ body.intro-active{overflow:hidden;}
 
   /* ── Sections：左に見出しラベル、右に本文 ── */
   main{padding-top:8px;}
-  .sec{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);gap:var(--gap);padding:64px 0;border-bottom:1px solid var(--line);}
-  .sec-label{font-size:14px;font-weight:500;color:var(--accent);padding-top:5px;}
+  .sec{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);gap:var(--gap);padding:48px 0;border-bottom:1px solid var(--line);}
+  .sec-label{font-size:14px;font-weight:500;color:var(--accent);padding-top:12px;}
   .sec-body{min-width:0;max-width:720px;}
-  h2{font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.4;margin-bottom:14px;}
-  h3{font-family:var(--sans);font-size:15px;font-weight:600;line-height:1.5;color:#8f0c21;margin:48px 0 0;padding:9px 14px;background:rgba(200,16,46,0.07);border-left:3px solid var(--accent);border-radius:0 3px 3px 0;}
+  h2{font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.4;color:#fff;background:var(--night-2);padding:8px 18px;border-radius:3px;margin-bottom:16px;}
+  h3{font-family:var(--sans);font-size:15px;font-weight:600;line-height:1.5;color:#8f0c21;margin:36px 0 0;padding:7px 14px;background:rgba(200,16,46,0.07);border-left:3px solid var(--accent);border-radius:0 3px 3px 0;}
   .sec-body :where(p){color:var(--ink-2);}
   .sec-body :where(p+p){margin-top:16px;}
   .sec-body strong{font-weight:600;color:var(--ink);}
@@ -266,7 +266,7 @@ body.intro-active{overflow:hidden;}
 
   /* Activities */
   .entries{list-style:none;}
-  .entry{padding:22px 0;border-bottom:1px solid var(--line);}
+  .entry{padding:18px 0;border-bottom:1px solid var(--line);}
   .entry:last-child{border-bottom:0;padding-bottom:0;}
   .entry-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;}
   .entry-venue{font-size:15px;font-weight:600;line-height:1.5;color:var(--ink);}
@@ -306,7 +306,7 @@ body.intro-active{overflow:hidden;}
     :root{--gap:14px;}
     .theme,.sec{grid-template-columns:minmax(0,1fr);}
     .theme-label,.sec-label{padding-top:0;}
-    .sec{padding:48px 0;}
+    .sec{padding:36px 0;}
   }
   @media(max-width:640px){
     nav{padding:0 20px;}
@@ -435,7 +435,7 @@ body.intro-active{overflow:hidden;}
 <div class="sec-body">
   <h2>Research &amp; Academic Activities</h2>
 
-  <h3 style="margin-top:28px;">Conference (Research Presentation)</h3>
+  <h3 style="margin-top:20px;">Conference (Research Presentation)</h3>
   <ul class="entries">
     <li class="entry">
       <div class="entry-head">
