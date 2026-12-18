@@ -225,7 +225,7 @@ body.intro-active{overflow:hidden;}
   .hero-roles{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;font-size:16px;color:#e4dff6;}
   .hero-roles li+li::before{content:'';display:inline-block;width:5px;height:5px;background:var(--rose);margin-right:22px;vertical-align:middle;position:relative;top:-1px;}
   .hero-photo-wrap{flex-shrink:0;}
-  .hero-photo{display:block;width:156px;height:auto;aspect-ratio:3/4;object-fit:cover;border:1px solid var(--lav-dim);border-radius:2px;}
+  .hero-photo{display:block;width:128px;height:auto;aspect-ratio:3/4;object-fit:cover;border:1px solid var(--lav-dim);border-radius:2px;}
 
   .theme{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);gap:var(--gap);padding:40px 0 56px;border-top:1px solid var(--lav-line);}
   .theme-label{font-size:14px;font-weight:500;color:var(--rose);padding-top:10px;}
@@ -268,11 +268,15 @@ body.intro-active{overflow:hidden;}
   .entry-title[lang="ja"]{font-family:'Shippori Mincho','Hiragino Mincho ProN','Yu Mincho',serif;font-style:normal;font-weight:500;font-size:18px;line-height:1.6;}
   .entry-title+.entry-title{margin-top:4px;}
   .entry-meta{font-size:14px;color:var(--ink-3);margin-top:8px;display:flex;flex-wrap:wrap;gap:2px 18px;}
+  .entry-meta+.entry-meta{margin-top:2px;}
   .entry-name{font-size:16px;font-weight:500;color:var(--ink);line-height:1.5;}
   .entry-note{font-size:14px;color:var(--ink-3);margin-top:2px;}
   .review-text{margin-top:14px;}
 
   /* Collaboration */
+  .tags-label{font-size:15px;font-weight:600;color:var(--ink);margin-top:28px;}
+  .tags-label+.tags{margin-top:10px;}
+  .collab-scope{margin-top:24px;}
   .value{margin-top:36px;padding:26px 28px;background:var(--card);border:1px solid var(--line);border-radius:3px;}
   .value h3{margin:0 0 12px;padding:0;border:0;color:var(--accent);}
   .value-list{list-style:none;display:flex;flex-direction:column;gap:8px;}
@@ -301,7 +305,7 @@ body.intro-active{overflow:hidden;}
     .hero{padding-top:100px;}
     .hero::before{background-position:right 0 top 64px;-webkit-mask-image:radial-gradient(300px 260px at 85% 22%,#000 0%,transparent 100%);mask-image:radial-gradient(300px 260px at 85% 22%,#000 0%,transparent 100%);}
     .hero-top{flex-direction:column-reverse;align-items:flex-start;gap:26px;padding-bottom:40px;}
-    .hero-photo{width:104px;}
+    .hero-photo{width:90px;}
     .hero-roles{flex-direction:column;gap:2px;}
     .hero-roles li+li::before{display:none;}
     .theme{padding:32px 0 44px;}
@@ -423,7 +427,7 @@ body.intro-active{overflow:hidden;}
 <div class="sec-body">
   <h2>Research &amp; Academic Activities</h2>
 
-  <h3 style="margin-top:28px;">Research Presentation</h3>
+  <h3 style="margin-top:28px;">Conference (Research Presentation)</h3>
   <ul class="entries">
     <li class="entry">
       <div class="entry-head">
@@ -435,20 +439,22 @@ body.intro-active{overflow:hidden;}
     </li>
     <li class="entry">
       <div class="entry-head">
-        <span class="entry-venue">NeurIPS 2026 Workshop on Trustworthy AI Evaluation (TAE: Trust-AI-Eval)</span>
+        <span class="entry-venue">NeurIPS 2026 Workshop on Trustworthy AI Evaluation (TAE)</span>
         <span class="status">Full Paper Accepted</span>
       </div>
       <p class="entry-title">When Attention Does Not Explain the Peak: Temporal Reference vs. Forecast Output in Attention-Based Time-Series Forecasting</p>
-      <p class="entry-meta"><span>Sydney, Australia</span><a href="https://tai-eval.github.io/papers/" target="_blank" rel="noopener noreferrer">tai-eval.github.io/papers</a></p>
+      <p class="entry-meta"><span>December 11, 2026</span><span>Sydney, Australia</span></p>
+      <p class="entry-meta"><a href="https://neurips.cc/virtual/2026/loc/sydney/178217" target="_blank" rel="noopener noreferrer">neurips.cc/virtual/2026/loc/sydney/178217</a><a href="https://tai-eval.github.io/papers/" target="_blank" rel="noopener noreferrer">tai-eval.github.io/papers</a></p>
     </li>
     <li class="entry">
       <div class="entry-head">
         <span class="entry-venue">MIRU 2026</span>
-        <span class="status">Accept</span>
+        <span class="status">Paper Accepted</span>
       </div>
       <p class="entry-title" lang="ja">時間構造の幾何的再埋め込みとViT注意構造の時間位相整合解析</p>
       <p class="entry-title">Geometric Re-embedding of Temporal Structure and Temporal Phase Alignment Analysis of ViT Attention</p>
-      <p class="entry-meta"><span>Nagasaki, Japan</span><a href="https://miru-committee.github.io/miru2026/program/timetable/" target="_blank" rel="noopener noreferrer">miru-committee.github.io/miru2026/program/timetable</a></p>
+      <p class="entry-meta"><span>August 5, 2026</span><span>Nagasaki, Japan</span></p>
+      <p class="entry-meta"><a href="https://miru-committee.github.io/miru2026/program/timetable/" target="_blank" rel="noopener noreferrer">miru-committee.github.io/miru2026/program/timetable</a></p>
     </li>
   </ul>
 
@@ -490,29 +496,19 @@ body.intro-active{overflow:hidden;}
 <div class="sec-body">
   <h2>Research Collaboration</h2>
   <p>
-    I welcome collaborative research using real-world data, particularly in manufacturing, supply chains, and social infrastructure.
-    Collaboration may include problem formulation, methodology development, proof-of-concept studies, conference presentations, and publications.
+    I welcome collaborative research using real-world data, particularly in manufacturing, supply chains, social infrastructure, and healthcare.
   </p>
+  <p class="tags-label">Example data</p>
   <ul class="tags">
-    <li>Demand / Planning / Inventory</li>
-    <li>Equipment Sensor Data</li>
-    <li>Factory / Process Data</li>
+    <li>Demand / Planning / Inventory Data</li>
+    <li>Sensor / Process Data</li>
     <li>Mobility Data</li>
     <li>Image Data</li>
-    <li>3D / Point Cloud Data</li>
+    <li>Point Cloud Data</li>
   </ul>
-
-  <div class="value">
-    <h3>Value</h3>
-    <ul class="value-list">
-      <li>Conference presentations and publications of research results, subject to agreement with partner organizations</li>
-      <li>Dissemination of collaborative initiatives to academic and technical communities</li>
-      <li>Proof-of-concept validation and assessment of practical applicability</li>
-    </ul>
-    <p class="value-note">
-      Note: Because collaboration may begin with problem reframing and methodology development, the research may not always map directly to an organization's immediate operational issue.
-    </p>
-  </div>
+  <p class="collab-scope">
+    Collaboration can cover problem formulation, methodology development, proof-of-concept validation, conference presentations and publications, and assessment of practical applicability.
+  </p>
 </div>
 </section>
 
