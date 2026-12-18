@@ -94,6 +94,10 @@ body.intro-active{overflow:hidden;}
 #progWrap{width:120px;height:2px;background:rgba(140,120,220,0.15);border-radius:2px;overflow:hidden;}
 #progBar{height:100%;width:0%;background:rgba(160,130,255,0.7);border-radius:2px;transition:width 0.1s linear;}
 #researcher-shell{display:none;opacity:0;transition:opacity 1.4s ease;}
+#skipIntro{position:fixed;right:24px;bottom:24px;z-index:20030;width:auto;height:auto;padding:8px 20px;border-radius:3px;background:rgba(120,100,200,0.10);border:1px solid rgba(190,177,247,0.45);color:rgba(228,223,246,0.9);font-family:'IBM Plex Sans','Hiragino Sans',sans-serif;font-size:14px;font-weight:500;letter-spacing:0.02em;cursor:pointer;transition:background 0.2s,color 0.2s,border-color 0.2s;}
+#skipIntro:hover{background:rgba(190,177,247,0.22);border-color:rgba(190,177,247,0.8);color:#fff;}
+#skipIntro:focus-visible{outline:2px solid #beb1f7;outline-offset:3px;}
+@media(max-width:600px){#skipIntro{right:16px;bottom:16px;}}
 </style>
 
 <style>
@@ -116,6 +120,7 @@ body.intro-active{overflow:hidden;}
     <span id="line2">Proactive Intelligence</span>
   </div>
 </div>
+<button id="skipIntro" type="button">Skip</button>
 <div id="controls">
 <div id="progWrap"><div id="progBar"></div></div>
 </div>
@@ -570,13 +575,15 @@ function clearTimers(){timers.forEach(clearTimeout);timers=[];}
 function scheduleText(e){clearTimers();timers.push(setTimeout(()=>document.getElementById('mainText').classList.add('show'),Math.max(0,T_TEXT*1000-e*1000)));timers.push(setTimeout(()=>document.getElementById('line2').classList.add('show'),Math.max(0,(T_TEXT+0.8)*1000-e*1000)));}
 function resetText(){document.getElementById('mainText').classList.remove('show');document.getElementById('line2').classList.remove('show');}
 function showFinalPage(){const tpl=document.getElementById('researcher-template');if(!tpl)return;document.open();document.write('<!DOCTYPE html>'+tpl.innerHTML);document.close();}
-function finishIntro(){const introWrap=document.getElementById('introWrap');const shell=document.getElementById('researcher-shell');const page=document.getElementById('researcherPage');introWrap.style.transition='opacity 1.2s ease';introWrap.style.opacity='0';setTimeout(()=>{introWrap.style.display='none';cancelAnimationFrame(rafId);shell.style.display='block';page.style.display='block';requestAnimationFrame(()=>{shell.style.opacity='1';page.style.opacity='1';document.body.classList.remove('intro-active');window.scrollTo(0,0);setTimeout(showFinalPage,2500);});},1200);}
+let skipped=false;function skipIntro(){if(skipped)return;skipped=true;clearTimers();cancelAnimationFrame(rafId);const w=document.getElementById('introWrap');w.style.transition='opacity 0.4s ease';w.style.opacity='0';setTimeout(showFinalPage,400);}
+function finishIntro(){if(skipped)return;const introWrap=document.getElementById('introWrap');const shell=document.getElementById('researcher-shell');const page=document.getElementById('researcherPage');introWrap.style.transition='opacity 1.2s ease';introWrap.style.opacity='0';setTimeout(()=>{introWrap.style.display='none';cancelAnimationFrame(rafId);shell.style.display='block';page.style.display='block';requestAnimationFrame(()=>{shell.style.opacity='1';page.style.opacity='1';document.body.classList.remove('intro-active');window.scrollTo(0,0);setTimeout(function(){if(!skipped)showFinalPage();},2500);});},1200);}
 function scheduleTransition(startedAt){setTimeout(finishIntro,Math.max(0,T_TOTAL*1000-startedAt*1000));}
 function startFrom(e){cancelAnimationFrame(rafId);resetText();clearTimers();paused=false;rings=0;const coreCell=Math.min(W,H)*0.055;const diagHalf=Math.hypot(W/2,H/2);const maxRings=Math.ceil(diagHalf/coreCell)+2;buildPulses(maxRings,coreCell);startTime=performance.now()-e*1000;pausedAt=e;const btnPP=document.getElementById('btnPP'); if(btnPP) btnPP.textContent='⏸';scheduleText(e);document.getElementById('introWrap').style.transition='none';document.getElementById('introWrap').style.display='block';document.getElementById('introWrap').style.opacity='1';document.getElementById('researcher-shell').style.display='none';document.getElementById('researcher-shell').style.opacity='0';document.getElementById('researcherPage').style.display='none';document.getElementById('researcherPage').style.opacity='0';scheduleTransition(e);rafId=requestAnimationFrame(loop);}
 const btnReplay=document.getElementById('btnReplay');
 if(btnReplay){btnReplay.addEventListener('click',()=>startFrom(0));}
 const btnPP=document.getElementById('btnPP');
 if(btnPP){btnPP.addEventListener('click',function(){if(paused){paused=false;startTime=performance.now()-pausedAt*1000;scheduleText(pausedAt);this.textContent='⏸';}else{paused=true;clearTimers();this.textContent='▶';}});}
+document.getElementById('skipIntro').addEventListener('click',skipIntro);
 startFrom(0);
 })();
 </script>
