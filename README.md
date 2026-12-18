@@ -1,4 +1,5 @@
 An English version is provided below.<br>
+Research site: https://yuji-akamatsu.github.io/research/<br>
 
 <img src="images/overview.jpg" align="right" width="80" alt="Research Overview">
 
@@ -95,7 +96,6 @@ Email: akamatsu [at] eagle.sophia.ac.jp
 
 ---
 
-Research site: https://yuji-akamatsu.github.io/research/<br>
 
 ## ENGLISH
 
