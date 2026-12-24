@@ -69,13 +69,11 @@ Proactive Intelligenceを研究テーマとして、観測データから将来�
 * 東京大学大学院工学系研究科 深層学習講座 修了
 
 ---
-
 ### Collaboration
 
 製造業、サプライチェーン、社会インフラ、医療分野を中心に、実データを用いた共創研究を歓迎します。
 
 対象例：
-
 * 需要・計画・在庫データ
 * センサー・プロセスデータ
 * モビリティデータ
@@ -103,7 +101,6 @@ Ph.D. Student / Interdisciplinary Research Scientist, Sophia University<br><br>
 Spatiotemporal Intelligence<br>
 Representation & Latent Dynamics<br>
 Forecasting & Decision Intelligence </span>
-
 ---
 
 ### About
@@ -152,7 +149,6 @@ Drawing on professional experience in 3D image processing, ECM, SCM, enterprise 
 * The University of Tokyo, Graduate School of Engineering — Physical AI and Intelligent Robotics Program, Certificate of Completion
 * The University of Tokyo, Graduate School of Engineering — Deep Generative Models Program, Certificate of Completion
 * The University of Tokyo, Graduate School of Engineering — Deep Learning Program, Certificate of Completion
-
 ---
 
 ### Collaboration
@@ -160,7 +156,6 @@ Drawing on professional experience in 3D image processing, ECM, SCM, enterprise 
 I welcome collaborative research with industry partners using real-world data, particularly in manufacturing, supply chains, social infrastructure, and healthcare.
 
 Example data:
-
 * Demand, planning, and inventory data
 * Sensor and process data
 * Mobility data
