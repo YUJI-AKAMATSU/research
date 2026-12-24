@@ -101,6 +101,7 @@ Ph.D. Student / Interdisciplinary Research Scientist, Sophia University<br><br>
 Spatiotemporal Intelligence<br>
 Representation & Latent Dynamics<br>
 Forecasting & Decision Intelligence </span>
+
 ---
 
 ### About
